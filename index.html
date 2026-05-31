@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programming Adventure Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-card">
+
+    <h1>🎮 Programming Adventure</h1>
+
+    <div class="level-box">
+        Level <span id="level">1</span>
+    </div>
+
+    <div class="score-box">
+        🏆 Score: <span id="score">0</span>
+    </div>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <h2 id="question"></h2>
+
+    <div class="options">
+        <button class="option-btn"></button>
+        <button class="option-btn"></button>
+        <button class="option-btn"></button>
+        <button class="option-btn"></button>
+    </div>
+
+    <p id="result"></p>
+
+    <button id="restartBtn" onclick="restartGame()">
+        🔄 Play Again
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
